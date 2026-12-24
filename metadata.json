@@ -1,0 +1,6 @@
+{
+  "name": "Tablet Shell Studio",
+  "description": "Pixel-accurate interactive PC and Tablet Mode recreation with Qt/QML export blueprint for Vorsente/tablet-shell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

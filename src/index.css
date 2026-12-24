@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-dot {
+  font-family: "Doto", "JetBrains Mono", monospace;
+  font-variation-settings: "ROND" 100;
+}
+
+.font-mono-ui {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle vertical fluted-glass pinstripe overlay matching the reference background */
+.fluted-stripes {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.22) 0px,
+    rgba(255, 255, 255, 0.04) 2px,
+    rgba(40, 38, 48, 0.08) 12px,
+    rgba(255, 255, 255, 0.26) 13px,
+    rgba(0, 0, 0, 0.03) 14px
+  );
+}
+
+.fluted-stripes-dark {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(0, 0, 0, 0.24) 11px,
+    rgba(255, 255, 255, 0.07) 13px,
+    rgba(0, 0, 0, 0.16) 14px
+  );
+}
+
+/* Clean custom scrollbar for launcher & QML drawer */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Thick Nothing-style horizontal slider */
+input[type="range"].nothing-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].nothing-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0;
+  height: 0;
+}
+input[type="range"].nothing-slider::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  border: 0;
+}
